@@ -1,0 +1,14 @@
+{
+  "baudrate": 115200,
+  "motor_id": 7,
+  "close_timeout_s": 360,
+  "position_settings": {
+    "open_deg": -11.5,
+    "closed_deg": 1920.4,
+    "speed_rpm": 180,
+    "direction": 1,
+    "open_ma": 500,
+    "close_ma": 500,
+    "control_mode": "position"
+  }
+}

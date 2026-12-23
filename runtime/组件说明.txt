@@ -1,0 +1,14 @@
+本文件夹提供 Windows x64 运行依赖。上位机及夹爪 SDK 源码位于外层的 studio 和 pro_gripper 目录。
+
+Python 3.12.10（Windows embeddable package），授权文件见本目录 LICENSE.txt
+https://www.python.org/downloads/release/python-31210/
+
+PyQt5 5.15.11 和 Qt 5.15.2（界面所需组件），许可文本见 Lib/site-packages/PyQt5_Qt5-5.15.2.dist-info/LICENSE
+https://pypi.org/project/PyQt5/5.15.11/
+https://download.qt.io/archive/qt/5.15/5.15.2/single/
+
+PyQt5-sip 12.20.2，许可文本见 Lib/site-packages/pyqt5_sip-12.20.2.dist-info/licenses/LICENSE
+https://pypi.org/project/PyQt5-sip/12.20.2/
+
+pyserial 3.5，许可文本见 Lib/site-packages/serial/LICENSE.txt
+https://pypi.org/project/pyserial/3.5/
